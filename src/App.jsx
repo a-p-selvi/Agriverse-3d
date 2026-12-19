@@ -515,8 +515,16 @@ function App() {
           className="brand"
           href="#home"
           onClick={() => setMenuOpen(false)}
+          style={{ display: "flex", alignItems: "center", gap: "8px" }}
         >
-          Agri<span>Verse</span> 🌱
+          <img
+            src="/logo.svg"
+            alt="AgriVerse Logo"
+            style={{ width: "32px", height: "32px", borderRadius: "8px" }}
+          />
+          <span>
+            Agri<span style={{ color: "#49a85c", fontStyle: "italic" }}>Verse</span>
+          </span>
         </a>
 
         {/* Mobile Hamburger Toggle */}
